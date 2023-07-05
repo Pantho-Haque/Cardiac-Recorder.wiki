@@ -1,1 +1,1 @@
-![UML of Cardiac Recorder]()
+![UML of Cardiac Recorder](https://raw.githubusercontent.com/Pantho-Haque/Cardiac-Recorder/main/assets/umldiagram.jpg)
