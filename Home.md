@@ -1,4 +1,5 @@
 [Repository](https://github.com/Pantho-Haque/Cardiac-Recorder)
+[Home](https://github.com/Pantho-Haque/Cardiac-Recorder/wiki)
 
 **Authors**
 |  |  |
